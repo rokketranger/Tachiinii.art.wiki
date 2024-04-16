@@ -7,3 +7,5 @@ A big emphasis is placed on digital media and analog, and the blend of the two i
 
 
 ![Ranger_Tachiinii_Art394R_1](https://github.com/rokketranger/Tachiinii.art/assets/113082999/a53db73a-1390-418f-a606-fba32f57a6f9)
+
+[@turbinetachiinii](https://www.instagram.com/turbinetachiinii?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)
