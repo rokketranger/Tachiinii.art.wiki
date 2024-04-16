@@ -1,1 +1,1 @@
-Welcome to Tachiinii Ranger's Portfolio Page! 
+Tachiinii Ranger
